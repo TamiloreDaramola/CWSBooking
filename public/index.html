@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Wash Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Car Wash Booking System</h1>
+
+        <div id="service-list">
+            <h2>Available Services</h2>
+            <ul id="services-container">
+            </ul>
+        </div>
+
+        <hr>
+
+        <div id="booking-section">
+            <h2>Book a Service</h2>
+            <form id="booking-form">
+                <label for="customerName">Your Name:</label>
+                <input type="text" id="customerName" name="customerName" required>
+                <label for="customerEmail">Your Email:</label>
+                <input type="email" id="customerEmail" name="email" required>
+
+                <label for="vehicleType">Select a Vehicle Type:</label>
+                <div class="vehicle-selection">
+                    <label>
+                        <input type="radio" name="vehicleType" value="Sedan" required>
+                        <img src="https://thumbs.dreamstime.com/b/classic-sedan-car-side-view-shot-outline-doodle-vector-illustration-design-print-coloring-book-265852090.jpg" alt="Sedan">
+                        <span>Sedan</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="vehicleType" value="SUV" required>
+                        <img src="https://www.shutterstock.com/image-vector/classic-luxury-suv-car-crossover-260nw-2261008263.jpg" alt="SUV">
+                        <span>SUV</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="vehicleType" value="Truck" required>
+                        <img src="https://cdn-icons-png.flaticon.com/512/819/819438.png" alt="Truck">
+                        <span>Truck</span>
+                    </label>
+                </div>
+
+                <label for="serviceId">Select a Service:</label>
+                <select id="serviceId" name="serviceId" required>
+                    <option value="" disabled selected>Loading services...</option>
+                </select>
+
+                <label for="bookingDate">Date:</label>
+                <input type="date" id="bookingDate" name="bookingDate" required>
+
+                <label for="bookingTime">Time:</label>
+                <input type="time" id="bookingTime" name="bookingTime" required>
+
+                <button type="submit">Book Now</button>
+            </form>
+            <p id="booking-message"></p>
+        </div>
+        
+        <hr>
+
+        <div id="add-service-form-section">
+            <h2>Add a New Service (Admin)</h2>
+            <form id="add-service-form">
+                <label for="name">Service Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="duration">Duration (minutes):</label>
+                <input type="number" id="duration" name="durationMinutes" required>
+
+                <label for="price">Price (Naira):</label>
+                <input type="number" id="price" name="price" step="0.01" required>
+
+                <button type="submit">Add Service</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
